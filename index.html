@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mshop - Интернет-магазин</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:wght@400;500;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./app.css" />
+  </head>
+  <body>
+    <!-- ══════════════ HEADER ══════════════ -->
+    <header>
+      <div class="header-inner">
+        <div class="logo">
+          <div class="logo-icon">m</div>
+          Mshop
+        </div>
+
+        <nav>
+          <div class="hamburger" id="hamburger">☰</div>
+          <div class="nav-item">
+            <a href="#" class="active">Сувениры</a>
+          </div>
+          <div class="nav-item">
+            <span>Красота И Здоровье ▾</span>
+            <div class="dropdown">
+              <a href="#">Уход за кожей</a>
+              <a href="#">Парфюмерия</a>
+              <a href="#">Косметика</a>
+            </div>
+          </div>
+          <div class="nav-item">
+            <span>Электроника ▾</span>
+            <div class="dropdown">
+              <a href="#">Смартфоны</a>
+              <a href="#">Аксессуары</a>
+              <a href="#">Наушники</a>
+            </div>
+          </div>
+          <div class="nav-item">
+            <span>Бренды ▾</span>
+            <div class="dropdown">
+              <a href="#">Nike</a>
+              <a href="#">Adidas</a>
+              <a href="#">Levi's</a>
+            </div>
+          </div>
+          <div class="nav-item">
+            <span>Обувь ▾</span>
+            <div class="dropdown">
+              <a href="#">Мужская одежда</a>
+              <a href="#" class="active-sub">Женская одежда</a>
+              <a href="#">Детская одежда</a>
+              <a href="#">Аксесуары</a>
+            </div>
+          </div>
+          <div class="nav-item">
+            <a href="#">Хоз. товары</a>
+          </div>
+          <div class="nav-item">
+            <a href="#">Авто Товары</a>
+          </div>
+        </nav>
+
+        <div class="header-actions">
+          <div class="search-box">
+            <svg
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <circle cx="11" cy="11" r="8" />
+              <line x1="21" y1="21" x2="16.65" y2="16.65" />
+            </svg>
+            <input type="text" placeholder="Поиск товаров" />
+          </div>
+          <div class="icon-btn">
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"
+              />
+            </svg>
+          </div>
+          <div class="icon-btn">
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+              <circle cx="12" cy="7" r="4" />
+            </svg>
+          </div>
+          <div class="icon-btn">
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+              <line x1="3" y1="6" x2="21" y2="6" />
+              <path d="M16 10a4 4 0 0 1-8 0" />
+            </svg>
+            <span class="cart-badge">2</span>
+          </div>
+          <div class="lang-switcher">
+            <span>O'zb</span>
+            <span>Русский</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- ══════════════ HERO SLIDER ══════════════ -->
+    <section class="hero">
+      <div class="slides" id="slides">
+        <div class="slide slide-1">
+          <div class="slide-bg"></div>
+          <div class="slide-content">
+            <div class="slide-text-box">
+              <h1>ШИРОКИЙ АССОРТИМЕНТ ОДЕЖДЫ</h1>
+              <p>
+                Одежда от известные брендов у нас в каталоге. Только
+                качественные вещи.
+              </p>
+              <a href="#" class="btn-catalog">ПЕРЕЙТИ В КАТАЛОГ</a>
+            </div>
+          </div>
+        </div>
+        <div class="slide slide-2">
+          <div class="slide-bg"></div>
+          <div class="slide-content">
+            <div class="slide-text-box">
+              <h1>НОВАЯ КОЛЛЕКЦИЯ СЕЗОНА</h1>
+              <p>
+                Последние тренды мировой моды теперь доступны в нашем магазине.
+              </p>
+              <a href="#" class="btn-catalog">ПЕРЕЙТИ В КАТАЛОГ</a>
+            </div>
+          </div>
+        </div>
+        <div class="slide slide-3">
+          <div class="slide-bg"></div>
+          <div class="slide-content">
+            <div class="slide-text-box">
+              <h1>ЛУЧШИЕ БРЕНДЫ ОБУВИ</h1>
+              <p>
+                Nike, Adidas, Jordan и другие топовые бренды с быстрой
+                доставкой.
+              </p>
+              <a href="#" class="btn-catalog">ПЕРЕЙТИ В КАТАЛОГ</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="slider-arrow prev" id="prevBtn">&#8249;</button>
+      <button class="slider-arrow next" id="nextBtn">&#8250;</button>
+      <div class="slider-dots" id="dots">
+        <div class="dot active" data-i="0"></div>
+        <div class="dot" data-i="1"></div>
+        <div class="dot" data-i="2"></div>
+      </div>
+    </section>
+
+    <!-- ══════════════ CATEGORY CARDS ══════════════ -->
+    <div class="category-section">
+      <!-- Sale card -->
+      <div class="cat-card sale">
+        <div class="sale-numbers">
+          60% 30% 70% 20% 10% 70% 30% 60% 50% 80% 20%
+        </div>
+        <div class="sale-big">SALE</div>
+        <div class="cat-info">
+          <h3>Акции</h3>
+          <p>Лучшие цены</p>
+        </div>
+      </div>
+
+      <!-- New arrivals -->
+      <div class="cat-card arrivals">
+        <div class="arr-img"></div>
+        <div class="cat-overlay"></div>
+        <div class="cat-info">
+          <h3>Новинки</h3>
+          <p>Новые позиции</p>
+        </div>
+      </div>
+
+      <!-- Sets -->
+      <div class="cat-card sets">
+        <div class="cat-bg"></div>
+        <div class="cat-overlay"></div>
+        <div class="cat-info">
+          <h3>Комплекты</h3>
+          <p>Все в одном</p>
+        </div>
+      </div>
+
+      <!-- Top -->
+      <div class="cat-card top">
+        <div class="cat-bg"></div>
+        <div class="cat-overlay"></div>
+        <div class="cat-info">
+          <h3>Топ</h3>
+          <p>Высокий рейтинг</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══════════════ PRODUCTS ══════════════ -->
+    <section class="products-section">
+      <div class="section-title">Популярные товары</div>
+      <div class="products-grid" id="productsGrid">
+        <!-- Row 1: Shoes -->
+        
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════ ABOUT SECTION ══════════════ -->
+    <section class="about-section">
+      <div class="about-wrapper">
+        <div class="about-watermark">Mshop</div>
+
+        <div class="about-left">
+          <h2>О ИНТЕРНЕТ-МАГАЗИНЕ Mshop</h2>
+          <p>Информация о магазине...</p>
+          <div class="sale-tags">
+            <div class="sale-tag">SALE</div>
+            <div class="sale-tag" style="transform: rotate(3deg)">SALE</div>
+            <div class="sale-tag" style="transform: rotate(-8deg)">SALE</div>
+            <div class="sale-tag" style="transform: rotate(5deg)">SALE</div>
+          </div>
+        </div>
+
+        <div class="about-features">
+          <div class="feature-item">
+            <div class="feature-icon">📦</div>
+            <div class="feature-text">
+              <h4>БЕСПЛАТНАЯ ДОСТАВКА ПО ТАШКЕНТУ</h4>
+              <p>Доставим вам заказ абсолютно бесплатно...</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">👥</div>
+            <div class="feature-text">
+              <h4>МЫ РАБОТАЕМ ....</h4>
+              <p>......</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">✅</div>
+            <div class="feature-text">
+              <h4>ПРОСТОТА В ЗАКАЗЕ И ИСПОЛЬЗОВАНИИ</h4>
+              <p>Для заказа о ....</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════ FOOTER ══════════════ -->
+    <footer>
+      <div class="footer-inner">
+        <div class="footer-col">
+          <h4>Каталог</h4>
+          <a href="#">Одежда</a>
+          <a href="#">Обувь</a>
+          <a href="#">Аксессуары</a>
+          <a href="#">Расчет стоимости</a>
+        </div>
+        <div class="footer-col">
+          <h4>Информация</h4>
+          <a href="#">Блог</a>
+          <a href="#">Контакты</a>
+          <a href="#">Доставка</a>
+          <a href="#">Оплата</a>
+          <a href="#">FAQ</a>
+        </div>
+        <div class="footer-col">
+          <h4>Контакты</h4>
+          <a href="mailto:info@grafus.info" class="footer-contact-email"
+            >info@grafus.info</a
+          >
+          <p style="color: #ccc">+998 90 000 00 00</p>
+          <h5>Мессенджеры</h5>
+          <div class="social-icons">
+            <div class="social-icon">
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+              >
+                <path
+                  d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.96 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"
+                />
+              </svg>
+            </div>
+          </div>
+          <h5>Наши соц.сети</h5>
+          <div class="social-icons">
+            <div class="social-icon">
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+              >
+                <path
+                  d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"
+                />
+              </svg>
+            </div>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Подписка на новости</h4>
+          <p style="color: #888; font-size: 13px">
+            Будьте в курсе скидок и новостей
+          </p>
+          <div class="newsletter-form">
+            <input type="email" placeholder="Ваш email" />
+            <button>›</button>
+          </div>
+          <p class="newsletter-note">
+            Подписываясь на рассылку вы соглашаетесь с обработкой персональных
+            данных
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-logo">
+          <div class="logo-icon" style="border-color: #fff">t</div>
+          Mshop
+        </div>
+        <div class="footer-links">
+          <a href="#">Политика конфиденциальности</a>
+          <a href="#">Пользовательское соглашение</a>
+        </div>
+      </div>
+    </footer>
+    <script type="module">
+  import { getProducts, loadCategories, initSearch } from './request.js';
+
+  document.addEventListener('DOMContentLoaded', () => {
+    // Загружаем товары
+    getProducts();
+
+    // Загружаем категории (обновит dropdown)
+    loadCategories();
+
+    // Инициализируем живой поиск
+    initSearch();
+  });
+</script>
+
+
+  </body>
+</html>
